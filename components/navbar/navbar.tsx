@@ -1,5 +1,6 @@
 "use client";
 
+import Arrow from "@/public/icons/arrow";
 import { useEffect, useState } from "react";
 
 const Navbar = () => {
@@ -40,7 +41,7 @@ const Navbar = () => {
       <a href="#" className="text-xl/6 font-semibold text-white">Project</a>
     </el-popover-group>
     <div className="hidden lg:flex ml-10 lg:justify-end">
-      <a href="#" className="text-xl/6 font-semibold text-black bg-white py-4 px-6 rounded-[15]">Get in touch <span aria-hidden="true" className='py-1 px-4 rounded-[8] ml-2 inline-block line-height bg-[var(--brand-color)] text-[var(--color-text)]'>&rarr;</span></a>
+      <a href="#" className="flex item-center text-xl/6 font-semibold text-black bg-white py-4 px-6 rounded-[15]">Get in touch <span aria-hidden="true" className='py-1 px-3 rounded-[8] ml-2 inline-block line-height bg-[var(--brand-color)] text-[var(--color-text)] mt-[-2]'> <Arrow/> </span></a>
     </div>
   </nav>
   <el-dialog>

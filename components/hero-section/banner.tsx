@@ -22,9 +22,9 @@ const Banner = () => {
       loop={true}
     >
       <SwiperSlide>
-        <div className="slide flex items-center justify-center h-full">
+        <div className="slide flex items-center justify-center h-full rounded-b-[150] overflow-hidden">
             <Image 
-            className="rounded-b-[150]"
+            className="w-full"
             src="/assets/image/banner.jpg"
             alt="banner"
             width={1920}
@@ -35,8 +35,9 @@ const Banner = () => {
       </SwiperSlide>
 
       <SwiperSlide>
-        <div className="slide flex items-center justify-center h-full">
+        <div className="slide flex items-center justify-center h-full rounded-b-[150] overflow-hidden">
             <Image 
+            className=" w-full"
             src="/assets/image/banner.jpg"
             alt="banner"
             width={1920}
@@ -47,8 +48,9 @@ const Banner = () => {
       </SwiperSlide>
 
       <SwiperSlide>
-        <div className="slide flex items-center justify-center h-full">
+        <div className="slide flex items-center justify-center h-full rounded-b-[150] overflow-hidden">
             <Image 
+            className=" w-full"
             src="/assets/image/banner.jpg"
             alt="banner"
             width={1920}
